@@ -19,7 +19,7 @@ The 8 aptitudes are:
 - Defense
 - Building
 - Luck
-## Strength
+### Strength
 **Description**
 Strength is the combat ability to fight enemies with weapons or bare hands. You can level up the aptitude to 32.
 
@@ -45,7 +45,7 @@ Berserker
 - If you have less than or equal to 30% of your maximum health, all your attacks will become critical damage.
 -  Level Required: 30
 
-## Constitution
+### Constitution
 
 **Description**  
 Constitution is the vitality we have, the hardness and the endurance of the body. You can level up the aptitude to 32.
