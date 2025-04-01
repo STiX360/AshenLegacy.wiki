@@ -1,10 +1,10 @@
 ## Tools & Weapons
 
-**Bow** – Dexterity: 4, Strength: 2
-**Brush** – Intelligence: 12
-**Crossbow** – Dexterity: 6, Strength: 4
-**Diamond Axe** – Building: 16, Strength: 16  
-**Diamond Hoe / Diamond Pickaxe / Diamond Shovel** – Building: 16  
+**Bow** – Dexterity: 4, Strength: 2  
+**Brush** – Intelligence: 12  
+**Crossbow** – Dexterity: 6, Strength: 4  
+**Diamond Axe** – Building: 16, Strength: 16    
+**Diamond Hoe / Diamond Pickaxe / Diamond Shovel** – Building: 16    
 **Diamond Sword** – Strength: 16
 **Fishing Rod** – Luck: 4
 **Flint And Steel** – Intelligence: 6
